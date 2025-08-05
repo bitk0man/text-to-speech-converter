@@ -1,0 +1,14 @@
+# 1. Переход в папку проекта
+cd /Users/mak/Documents/Cursor/text-to-speech-converter
+
+# 2. Проверка файлов
+ls -la
+
+# 3. Запуск программы
+python3 quick_start.py
+
+# 4. Проверка результатов
+ls -la output/
+
+# 5. Открытие папки с результатами
+open output/
